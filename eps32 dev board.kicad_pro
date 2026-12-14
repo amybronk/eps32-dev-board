@@ -492,7 +492,18 @@
       "conn",
       "passive"
     ],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "my_button",
+      "my_conn",
+      "my_diode",
+      "my_iC's",
+      "my_LED",
+      "my_MCU",
+      "my_passive",
+      "my_power_IC",
+      "my_sensors",
+      "my_ESD_chip"
+    ]
   },
   "meta": {
     "filename": "eps32 dev board.kicad_pro",
@@ -696,7 +707,7 @@
         "uuid": "4d990ac7-9d6b-4af0-95cd-ad874c8af078"
       }
     ],
-    "used_designators": "#PWR1-28,C1-4,D1-2,IC1-6,J1-3,JP1-4,L1-2,LED1-5,R1-12,S1-2,U1,tp1-7",
+    "used_designators": "#PWR1-42,C1-19,D1-4,IC1-10,J1-3,JP1-4,L1-2,LED1-5,R1-20,S1-2,U1-2,tp1-7",
     "variants": []
   },
   "sheets": [

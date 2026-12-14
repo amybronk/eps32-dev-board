@@ -534,6 +534,237 @@
 		)
 		(uuid "b6e02b63-bcdb-4ca5-92d3-655f1c7ef254")
 	)
+	(hierarchical_label "IO_10"
+		(shape bidirectional)
+		(at 72.39 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d4e1b31-cdbe-4755-9f6e-7ee626f53f7f")
+	)
+	(hierarchical_label "IO_12"
+		(shape bidirectional)
+		(at 72.39 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35336e4e-3108-4923-b805-ec44e422150b")
+	)
+	(hierarchical_label "IO_42"
+		(shape bidirectional)
+		(at 72.39 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48fed375-92ab-46ab-bbcd-f615911fbf37")
+	)
+	(hierarchical_label "IO_13"
+		(shape bidirectional)
+		(at 72.39 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d2d2643-ae99-47d0-b1fc-b23a967e7a0a")
+	)
+	(hierarchical_label "IO_5"
+		(shape bidirectional)
+		(at 72.39 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65de9c89-7421-42ad-a816-f7d1dfddf677")
+	)
+	(hierarchical_label "IO_2"
+		(shape bidirectional)
+		(at 72.39 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "688a7526-147b-4b3a-bcd3-6e0ed037f154")
+	)
+	(hierarchical_label "IO_38"
+		(shape bidirectional)
+		(at 72.39 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c217072-1302-436f-acb5-274883e1dfd4")
+	)
+	(hierarchical_label "IO_18"
+		(shape bidirectional)
+		(at 72.39 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f4cc81c-492f-4613-b66a-947d214a4d60")
+	)
+	(hierarchical_label "IO_15"
+		(shape bidirectional)
+		(at 72.39 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "836b066a-2820-448d-b51a-f13cb8f19d05")
+	)
+	(hierarchical_label "IO_17"
+		(shape bidirectional)
+		(at 72.39 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a4eb91b-3b72-45ca-9989-9ad923d80ca0")
+	)
+	(hierarchical_label "IO_41"
+		(shape bidirectional)
+		(at 72.39 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3e56393-0d79-410d-949d-7f42746fd2c7")
+	)
+	(hierarchical_label "IO_21"
+		(shape bidirectional)
+		(at 72.39 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "adc5631f-5375-4ae0-8cfa-844ad5ba9ea6")
+	)
+	(hierarchical_label "IO_4"
+		(shape bidirectional)
+		(at 72.39 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "af62d3cf-0db0-4dbc-9d38-c9603c437d94")
+	)
+	(hierarchical_label "IO_11"
+		(shape bidirectional)
+		(at 72.39 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b351dd7e-479a-4274-9816-b82020402385")
+	)
+	(hierarchical_label "IO_40"
+		(shape bidirectional)
+		(at 72.39 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc4403ad-8f68-4949-b61c-50fa319bdbb1")
+	)
+	(hierarchical_label "IO_1"
+		(shape bidirectional)
+		(at 72.39 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c263a9da-0a7d-45d4-8377-f2dedbd150df")
+	)
+	(hierarchical_label "IO_39"
+		(shape bidirectional)
+		(at 72.39 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6d10694-44f5-4055-8d75-2f605836f1d5")
+	)
+	(hierarchical_label "IO_6"
+		(shape bidirectional)
+		(at 72.39 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ddff24a1-69d5-4110-8862-76d65873912d")
+	)
+	(hierarchical_label "IO_16"
+		(shape bidirectional)
+		(at 72.39 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e062cf24-c20f-4e86-ae3b-bd9e04ff79d9")
+	)
+	(hierarchical_label "IO_14"
+		(shape bidirectional)
+		(at 72.39 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e9d2a562-6f4c-4d27-9146-d34d3e160f90")
+	)
+	(hierarchical_label "IO_7"
+		(shape bidirectional)
+		(at 72.39 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f47c1a71-01b3-4df6-991d-2f9c09b2c17c")
+	)
 	(symbol
 		(lib_id "my_conn:test_point")
 		(at 129.54 120.65 270)
@@ -837,84 +1068,6 @@
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
 					(reference "tp4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 125.73 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b3ac5e8e-899c-4977-b87e-f82addf4b952")
-		(property "Reference" "#PWR017"
-			(at 125.73 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 125.73 96.266 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 125.73 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8bc0832a-d161-408b-9036-bd6325775215")
-		)
-		(instances
-			(project "eps32 dev board"
-				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR017")
 					(unit 1)
 				)
 			)
