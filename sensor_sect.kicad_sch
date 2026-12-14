@@ -9,7 +9,255 @@
 		(rev "${versie}")
 	)
 	(lib_symbols
-		(symbol "MY_IC's:24LC1025-I_SN"
+		(symbol "PCM_SparkFun-PowerSymbol:3.3V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.3V"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"3.3V\""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_SparkFun-PowerSymbol:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR016"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -1.27) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "my_iC's:24LC1025-I_SN"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -169,7 +417,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 0 0)
+					(at 25.4 0 180)
 					(length 5.08)
 					(name "A0"
 						(effects
@@ -187,7 +435,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
+					(at 25.4 -2.54 180)
 					(length 5.08)
 					(name "A1"
 						(effects
@@ -205,7 +453,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 0)
+					(at 25.4 -5.08 180)
 					(length 5.08)
 					(name "A2"
 						(effects
@@ -223,9 +471,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 0)
+					(at 25.4 -7.62 180)
 					(length 5.08)
-					(name "VSS"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -241,7 +489,7 @@
 					)
 				)
 				(pin passive line
-					(at 25.4 -7.62 180)
+					(at 0 -5.08 0)
 					(length 5.08)
 					(name "SDA"
 						(effects
@@ -259,7 +507,7 @@
 					)
 				)
 				(pin passive line
-					(at 25.4 -5.08 180)
+					(at 0 -7.62 0)
 					(length 5.08)
 					(name "SCL"
 						(effects
@@ -277,7 +525,7 @@
 					)
 				)
 				(pin passive line
-					(at 25.4 -2.54 180)
+					(at 0 -2.54 0)
 					(length 5.08)
 					(name "WP"
 						(effects
@@ -295,7 +543,7 @@
 					)
 				)
 				(pin passive line
-					(at 25.4 0 180)
+					(at 0 0 0)
 					(length 5.08)
 					(name "VCC"
 						(effects
@@ -315,7 +563,222 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MY_sensors:AHT20"
+		(symbol "my_passive:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.048 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "R"
+				(at 1.2647 0.6963 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 13.97 -96.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" ""
+				(at 13.97 -196.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "0.4"
+				(at 13.97 -396.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "SAMSUNG"
+				(at 13.97 -496.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "RA1005F822CS"
+				(at 13.97 -596.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" ""
+				(at 13.97 -696.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" ""
+				(at 13.97 -796.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" ""
+				(at 13.97 -896.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" ""
+				(at 13.97 -996.19 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(rectangle
+					(start 1.27 1.016)
+					(end 6.35 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "my_sensors:AHT20"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -475,7 +938,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 0 0)
+					(at 27.94 0 180)
 					(length 5.08)
 					(name "NC_1"
 						(effects
@@ -493,9 +956,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
+					(at 0 0 0)
 					(length 5.08)
-					(name "VDD"
+					(name "VCC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -529,7 +992,7 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -5.08 180)
+					(at 0 -2.54 0)
 					(length 5.08)
 					(name "SDA"
 						(effects
@@ -547,7 +1010,7 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -2.54 180)
+					(at 27.94 -5.08 180)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -565,7 +1028,7 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 0 180)
+					(at 27.94 -2.54 180)
 					(length 5.08)
 					(name "NC_2"
 						(effects
@@ -585,7 +1048,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MY_sensors:BH1750FVI-TR"
+		(symbol "my_sensors:BH1750FVI-TR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -763,7 +1226,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
+					(at 27.94 0 180)
 					(length 5.08)
 					(name "ADDR"
 						(effects
@@ -781,7 +1244,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 0)
+					(at 27.94 -5.08 180)
 					(length 5.08)
 					(name "GND"
 						(effects
@@ -799,7 +1262,7 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 -5.08 180)
+					(at 0 -2.54 0)
 					(length 5.08)
 					(name "SDA"
 						(effects
@@ -835,7 +1298,7 @@
 					)
 				)
 				(pin passive line
-					(at 27.94 0 180)
+					(at 0 -5.08 0)
 					(length 5.08)
 					(name "SCL"
 						(effects
@@ -856,187 +1319,409 @@
 			(embedded_fonts no)
 		)
 	)
-	(symbol
-		(lib_id "MY_sensors:AHT20")
-		(at 129.54 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52b9a0c4-db59-4814-ac63-c87891dd7f8a")
-		(property "Reference" "IC3"
-			(at 143.51 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(junction
+		(at 78.74 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28620878-0375-471d-88e4-f7af73a1bf81")
+	)
+	(junction
+		(at 73.66 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c8c274d-6e9c-430d-b625-5b0b169b5bd6")
+	)
+	(junction
+		(at 73.66 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79208cea-e7f1-411d-a8ee-e41214ac6f53")
+	)
+	(junction
+		(at 81.28 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e577b1b-ac1d-44d6-84ee-61e832155e4c")
+	)
+	(junction
+		(at 81.28 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e5fbd1d-48b7-46a9-aad8-12b0fe375014")
+	)
+	(junction
+		(at 78.74 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91b57936-0c1b-47bb-826e-ecb6641242e8")
+	)
+	(junction
+		(at 83.82 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf879243-9c19-4e41-862f-79e0c914bc77")
+	)
+	(junction
+		(at 83.82 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c214b617-9f70-491c-a1c2-797f8d0e02c5")
+	)
+	(junction
+		(at 66.04 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef994bb5-2d4c-4f74-ad0a-0810c6f9122f")
+	)
+	(junction
+		(at 66.04 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd733c7e-4b49-477e-a4c3-02b04210fbeb")
+	)
+	(no_connect
+		(at 114.3 63.5)
+		(uuid "12a23e15-6e8a-4eb2-9ece-4ef342ff3873")
+	)
+	(no_connect
+		(at 114.3 60.96)
+		(uuid "dcac4960-6d76-4434-80c7-c690f965ce53")
+	)
+	(wire
+		(pts
+			(xy 66.04 48.26) (xy 66.04 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "109a01e0-d8fa-48b6-affb-d7be774d576b")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8) (xy 83.82 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194bf793-7dfc-4b14-aea0-ff75a51b6c57")
+	)
+	(wire
+		(pts
+			(xy 81.28 63.5) (xy 81.28 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dde82ba-0f2d-4d26-9fe7-83ea991a12e0")
+	)
+	(wire
+		(pts
+			(xy 63.5 66.04) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a699ddf-b9f5-40fd-8226-d51dde447250")
+	)
+	(wire
+		(pts
+			(xy 116.84 68.58) (xy 116.84 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "306bb3ed-8331-4418-9445-f66ba6eda05e")
+	)
+	(wire
+		(pts
+			(xy 83.82 60.96) (xy 86.36 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4919f3b4-9298-4536-9e4f-9e2ba770db88")
+	)
+	(wire
+		(pts
+			(xy 78.74 66.04) (xy 78.74 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2092c0-bfdb-4109-880c-9c011c254ca8")
+	)
+	(wire
+		(pts
+			(xy 83.82 50.8) (xy 83.82 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f914f36-e414-4945-9aa1-58373f955431")
+	)
+	(wire
+		(pts
+			(xy 83.82 96.52) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56269c7e-db1c-456b-9806-672d3d60af35")
+	)
+	(wire
+		(pts
+			(xy 73.66 53.34) (xy 73.66 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64b61e1d-045b-4cc0-950e-ca2376ab9dc9")
+	)
+	(wire
+		(pts
+			(xy 116.84 86.36) (xy 116.84 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66aa5df9-c649-46b7-89f2-59177d3e0c46")
+	)
+	(wire
+		(pts
+			(xy 114.3 106.68) (xy 114.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6754cac3-90a8-4a20-8990-28b04a24a059")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8) (xy 66.04 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6811c40c-52b5-42ac-a699-30a6a5b4a01e")
+	)
+	(wire
+		(pts
+			(xy 81.28 101.6) (xy 86.36 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70888c90-f5da-4976-b050-33b9bd3d9411")
+	)
+	(wire
+		(pts
+			(xy 116.84 66.04) (xy 114.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a47f5ca-0e59-41f8-bd87-f48fcea83666")
+	)
+	(wire
+		(pts
+			(xy 114.3 104.14) (xy 111.76 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d3b8491-aaf3-45a2-a21e-6b16e1f7ea48")
+	)
+	(wire
+		(pts
+			(xy 116.84 83.82) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5728f7-69a3-4cae-b59c-d9afe4432fb0")
+	)
+	(wire
+		(pts
+			(xy 81.28 81.28) (xy 86.36 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81b3b18a-0fcc-4a05-8ea9-a1fb4269a238")
+	)
+	(wire
+		(pts
+			(xy 66.04 50.8) (xy 66.04 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9329e74a-d37d-47fc-a224-8880c26e33c1")
+	)
+	(wire
+		(pts
+			(xy 63.5 63.5) (xy 66.04 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bfef2d5-de24-4425-9894-850e1edbbfc4")
+	)
+	(wire
+		(pts
+			(xy 78.74 83.82) (xy 86.36 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a12aa1c8-b4dc-45e8-87de-20538daddbc6")
+	)
+	(wire
+		(pts
+			(xy 73.66 60.96) (xy 73.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a12d378b-c845-4edf-8a1b-6ab35c37cfdd")
+	)
+	(wire
+		(pts
+			(xy 86.36 78.74) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adac4400-f9cf-4aee-a2be-1ecf86c8e6fe")
+	)
+	(wire
+		(pts
+			(xy 66.04 60.96) (xy 66.04 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc5161fd-1363-4358-861c-ead331016fff")
+	)
+	(wire
+		(pts
+			(xy 78.74 83.82) (xy 78.74 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be28c89a-358f-4ab4-b71a-1cebc0ff82bf")
+	)
+	(wire
+		(pts
+			(xy 86.36 96.52) (xy 83.82 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2aaad27-c527-4406-a0b7-a25435e96c1d")
+	)
+	(wire
+		(pts
+			(xy 83.82 60.96) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c572f9e3-8b5a-474a-8b5b-2caeef71685e")
+	)
+	(wire
+		(pts
+			(xy 78.74 104.14) (xy 86.36 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb481aff-1c90-4ff0-bf67-886379ab7035")
+	)
+	(wire
+		(pts
+			(xy 73.66 66.04) (xy 86.36 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8cfa20e-75c5-46cf-876b-1c63186e2312")
+	)
+	(wire
+		(pts
+			(xy 66.04 63.5) (xy 86.36 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35f3af3-9e00-4c0d-9da9-ca849381a079")
+	)
+	(wire
+		(pts
+			(xy 81.28 81.28) (xy 81.28 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f23d943d-424c-4414-ac5c-8656ca0842dd")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape input)
+		(at 63.5 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "AHT20"
-			(at 143.51 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "b1363195-e7b3-433a-8bb3-c1a8c0f4245b")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape input)
+		(at 63.5 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Footprint" "sensors:AHT20"
-			(at 153.67 164.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-learn.adafruit.com/assets/assets/000/091/676/original/AHT20-datasheet-2020-4-16.pdf?1591047915"
-			(at 153.67 264.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Adafruit AHT20 - Temperature & Humidity Sensor Breakout Board - STEMMA QT / Qwiic"
-			(at 129.54 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "1.1"
-			(at 153.67 464.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Adafruit"
-			(at 153.67 564.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "AHT20"
-			(at 153.67 664.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 153.67 764.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 153.67 864.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 153.67 964.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 153.67 1064.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "4"
-			(uuid "95428a32-ff42-419c-9d3d-d92517c5f887")
-		)
-		(pin "5"
-			(uuid "200fc950-d341-4c3f-aa47-8223fc122d6e")
-		)
-		(pin "6"
-			(uuid "04ef1796-1e0e-44ed-9c92-422d31bc68f5")
-		)
-		(pin "1"
-			(uuid "1c98e1f5-a414-487e-baa1-bc6ba9c5747c")
-		)
-		(pin "2"
-			(uuid "e10fa55d-c9f5-4ce1-b86f-5cdae482601b")
-		)
-		(pin "3"
-			(uuid "fd4f7a32-9c12-44eb-a581-d1099d69f7b3")
-		)
-		(instances
-			(project "eps32 dev board"
-				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
-					(reference "IC3")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "d16872f9-182b-401d-9792-9f3ac0f8eeb4")
 	)
 	(symbol
-		(lib_id "MY_sensors:BH1750FVI-TR")
-		(at 129.54 88.9 0)
+		(lib_id "my_sensors:BH1750FVI-TR")
+		(at 86.36 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1045,9 +1730,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6d5eca46-a039-4594-bbda-cc7955af3952")
-		(property "Reference" "IC4"
-			(at 143.51 81.28 0)
+		(uuid "25aee9a5-443e-4c4b-9a11-30f442798eff")
+		(property "Reference" "IC6"
+			(at 100.33 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1057,7 +1742,7 @@
 			)
 		)
 		(property "Value" "BH1750FVI-TR"
-			(at 143.51 83.82 0)
+			(at 100.33 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1067,7 +1752,7 @@
 			)
 		)
 		(property "Footprint" "sensors:WSOF6"
-			(at 153.67 183.82 0)
+			(at 110.49 173.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1079,7 +1764,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/2/BH1750FVI-TR.pdf"
-			(at 153.67 283.82 0)
+			(at 110.49 273.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1776,7 @@
 			)
 		)
 		(property "Description" "Ambient Light Sensor,16bit,I2C,WSOF6I ROHM BH1750FVI-TR Ambient Light Sensor Unit Surface Mount"
-			(at 129.54 88.9 0)
+			(at 86.36 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1102,7 +1787,7 @@
 			)
 		)
 		(property "Height" ""
-			(at 153.67 483.82 0)
+			(at 110.49 473.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1114,7 +1799,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "ROHM Semiconductor"
-			(at 153.67 583.82 0)
+			(at 110.49 573.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1126,7 +1811,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "BH1750FVI-TR"
-			(at 153.67 683.82 0)
+			(at 110.49 673.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1138,7 +1823,7 @@
 			)
 		)
 		(property "Mouser Part Number" "755-BH1750FVI-TR"
-			(at 153.67 783.82 0)
+			(at 110.49 773.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1150,7 +1835,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/BH1750FVI-TR?qs=phc6PQ%252BTPUNy88lRCs6mVA%3D%3D"
-			(at 153.67 883.82 0)
+			(at 110.49 873.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1162,7 +1847,7 @@
 			)
 		)
 		(property "Arrow Part Number" "BH1750FVI-TR"
-			(at 153.67 983.82 0)
+			(at 110.49 973.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1174,7 +1859,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/bh1750fvi-tr/rohm-semiconductor.html?utm_currency=USD&region=nac"
-			(at 153.67 1083.82 0)
+			(at 110.49 1073.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1185,36 +1870,36 @@
 				(justify left top)
 			)
 		)
-		(pin "6"
-			(uuid "a643a082-1703-481c-a43a-ccc0f80cb9b3")
-		)
 		(pin "1"
-			(uuid "c6d595c6-f90f-4ac1-b19a-cb1ea485de06")
-		)
-		(pin "2"
-			(uuid "c43e0289-9c03-4cb6-9151-44ad803c34d7")
+			(uuid "2a64d6ba-ab7a-4d16-888f-cd71b90831a5")
 		)
 		(pin "5"
-			(uuid "6a32d182-610e-42b4-8d0b-ecd333f97de1")
+			(uuid "f0280948-d6d5-48fe-aae1-d0347b1693b1")
 		)
-		(pin "3"
-			(uuid "871142dd-0ebd-4c79-8279-8abe189a9e6a")
+		(pin "2"
+			(uuid "cb222e42-9b07-4cc7-af5d-94c89c4cf773")
 		)
 		(pin "4"
-			(uuid "9269fb63-bd26-48ce-9058-330f639e8276")
+			(uuid "6b7b6bee-7764-421a-8356-39bdd0303a05")
+		)
+		(pin "6"
+			(uuid "f2f54581-6b05-4287-852d-baf4cb130166")
+		)
+		(pin "3"
+			(uuid "322ef250-551e-4fb6-acb9-3954885e9322")
 		)
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
-					(reference "IC4")
+					(reference "IC6")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "MY_IC's:24LC1025-I_SN")
-		(at 129.54 118.11 0)
+		(lib_id "my_passive:R")
+		(at 73.66 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1223,9 +1908,333 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fbbc4f37-3e54-4443-8be7-4b8044a20e31")
+		(uuid "6b70c790-8a9a-47ad-8fca-b7ab0cf046d2")
+		(property "Reference" "R8"
+			(at 76.2 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 76.2 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at -22.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" ""
+			(at -122.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.4"
+			(at -322.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at -422.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RA1005F822CS"
+			(at -522.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at -622.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at -722.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at -822.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at -922.53 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "a029678b-4f5c-4d7f-8ec5-a8d3547eaa33")
+		)
+		(pin "2"
+			(uuid "929a7b57-94aa-4187-bb33-490c03700708")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 114.3 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7279edcd-2cd6-4d39-ab8a-896ba239b545")
+		(property "Reference" "#PWR016"
+			(at 114.3 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 108.966 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c0deef9-d709-4687-b56c-5084b3fa52d9")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:3.3V")
+		(at 66.04 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7abad348-970c-47fb-a820-c2123565f3ad")
+		(property "Reference" "#PWR01"
+			(at 66.04 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3V"
+			(at 66.04 44.45 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"3.3V\""
+			(at 66.04 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9fcf179-5572-43e7-a018-917b23632b87")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_iC's:24LC1025-I_SN")
+		(at 86.36 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d5a20e8-a002-4aeb-8d48-2a615205d27c")
 		(property "Reference" "IC2"
-			(at 142.24 110.49 0)
+			(at 99.06 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1235,7 +2244,7 @@
 			)
 		)
 		(property "Value" "24LC1025-I_SN"
-			(at 142.24 113.03 0)
+			(at 99.06 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1245,7 +2254,7 @@
 			)
 		)
 		(property "Footprint" "IC's:SOIC127P600X175-8N"
-			(at 151.13 213.03 0)
+			(at 107.95 191.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1257,7 +2266,7 @@
 			)
 		)
 		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001941L.pdf"
-			(at 151.13 313.03 0)
+			(at 107.95 291.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1269,7 +2278,7 @@
 			)
 		)
 		(property "Description" "1024K, 128K X 8, 2.5V SER EE, 128B PAGE"
-			(at 129.54 118.11 0)
+			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1280,7 +2289,7 @@
 			)
 		)
 		(property "Height" "1.75"
-			(at 151.13 513.03 0)
+			(at 107.95 491.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1292,7 +2301,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Microchip"
-			(at 151.13 613.03 0)
+			(at 107.95 591.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1304,7 +2313,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "24LC1025-I/SN"
-			(at 151.13 713.03 0)
+			(at 107.95 691.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +2325,7 @@
 			)
 		)
 		(property "Mouser Part Number" "579-24LC1025-I/SN"
-			(at 151.13 813.03 0)
+			(at 107.95 791.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1328,7 +2337,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/24LC1025-I-SN?qs=dQMF8gqycOWQTgNqsQn2tw%3D%3D"
-			(at 151.13 913.03 0)
+			(at 107.95 891.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1340,7 +2349,7 @@
 			)
 		)
 		(property "Arrow Part Number" "24LC1025-I/SN"
-			(at 151.13 1013.03 0)
+			(at 107.95 991.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1352,7 +2361,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/24lc1025-isn/microchip-technology?utm_currency=USD&region=europe"
-			(at 151.13 1113.03 0)
+			(at 107.95 1091.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1364,33 +2373,535 @@
 			)
 		)
 		(pin "6"
-			(uuid "aa9957c3-79fb-424b-887e-2717bf4a610b")
-		)
-		(pin "7"
-			(uuid "4c21fb24-edc2-450e-9d50-16b08702c4a5")
+			(uuid "276092ba-5981-4d88-acd9-f5e15105526d")
 		)
 		(pin "2"
-			(uuid "92342493-acc1-4ee8-a11c-40bf547a7a53")
-		)
-		(pin "3"
-			(uuid "584d684e-8528-4822-9368-bbb7845635ce")
-		)
-		(pin "4"
-			(uuid "4d81b745-2110-4677-b736-7d4aff95cf68")
-		)
-		(pin "1"
-			(uuid "2a3ea3f7-2e15-4bb0-8069-343e9f2dba84")
+			(uuid "b7cb88f9-1d59-4772-8c28-a1ffbfe8b390")
 		)
 		(pin "5"
-			(uuid "dac56a8f-d554-4066-8837-77a83006a166")
+			(uuid "3c883e8a-cd53-420a-9371-afa3f83b1d14")
+		)
+		(pin "4"
+			(uuid "bcc9a1bb-9c28-48db-a6d9-a1c768835d86")
+		)
+		(pin "3"
+			(uuid "eec854ae-04e0-4c99-bcf6-ffbf90c1ad7a")
+		)
+		(pin "1"
+			(uuid "ce76ff5c-d8bc-4118-9895-e77a16d5f4c3")
+		)
+		(pin "7"
+			(uuid "447794f6-4f08-4fe4-85cf-a2932100467f")
 		)
 		(pin "8"
-			(uuid "d55185fb-ebb7-440c-90dc-8742e95881c7")
+			(uuid "43e27e8b-0c72-4341-aab3-17d924f264e9")
 		)
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
 					(reference "IC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_passive:R")
+		(at 66.04 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ca8503b-d93e-4610-824f-d5e8561c59ba")
+		(property "Reference" "R7"
+			(at 68.58 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 68.58 58.4199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at -30.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" ""
+			(at -130.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.4"
+			(at -330.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at -430.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RA1005F822CS"
+			(at -530.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at -630.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at -730.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at -830.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at -930.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "5aad378c-ec55-44f2-8e86-a053c2f3d1cc")
+		)
+		(pin "2"
+			(uuid "4d66ed58-2692-42df-91ba-38fc1b629547")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 116.84 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c20fe81d-0447-47b6-ae92-83d7fda9a3d9")
+		(property "Reference" "#PWR019"
+			(at 116.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 70.866 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f33ddc3f-b5f6-4e8a-83bd-ad739d5cd768")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 116.84 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9c0a541-35cb-44d9-af98-59279282da80")
+		(property "Reference" "#PWR018"
+			(at 116.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 88.646 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da336232-3d5e-4abd-9804-1612bee74e37")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_sensors:AHT20")
+		(at 86.36 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef99423d-4351-4b57-8ba9-6ae1e2f199c8")
+		(property "Reference" "IC3"
+			(at 100.33 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AHT20"
+			(at 100.33 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "sensors:AHT20"
+			(at 110.49 155.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-learn.adafruit.com/assets/assets/000/091/676/original/AHT20-datasheet-2020-4-16.pdf?1591047915"
+			(at 110.49 255.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Adafruit AHT20 - Temperature & Humidity Sensor Breakout Board - STEMMA QT / Qwiic"
+			(at 86.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.1"
+			(at 110.49 455.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Adafruit"
+			(at 110.49 555.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "AHT20"
+			(at 110.49 655.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 110.49 755.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 110.49 855.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 110.49 955.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 110.49 1055.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "5"
+			(uuid "acf9a60c-146c-4c1b-9628-62b7b04fe05d")
+		)
+		(pin "4"
+			(uuid "f9d14937-3496-4057-ad7f-d3a4fe2a1656")
+		)
+		(pin "6"
+			(uuid "168960d2-ce4f-4070-a18f-fa4a1fc301dd")
+		)
+		(pin "3"
+			(uuid "05b02685-abf4-4b8b-a617-1158ec3f4fbb")
+		)
+		(pin "2"
+			(uuid "7432e48b-5192-4029-9553-950a02b56c20")
+		)
+		(pin "1"
+			(uuid "8446fb65-44f6-487a-bf01-40c8faf4dddf")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/6655ca5c-ac39-4c38-96b2-831f7cb12c3d"
+					(reference "IC3")
 					(unit 1)
 				)
 			)

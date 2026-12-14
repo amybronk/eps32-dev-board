@@ -23,6 +23,26 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 38.1) (xy 88.9 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63154f97-7bf9-4182-b05b-7d33e42820d3")
+	)
+	(wire
+		(pts
+			(xy 50.8 67.31) (xy 88.9 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "686f24df-f9ea-4ffd-9b22-8c8380c22bf1")
+	)
+	(wire
+		(pts
 			(xy 50.8 27.94) (xy 88.9 27.94)
 		)
 		(stroke
@@ -30,6 +50,26 @@
 			(type default)
 		)
 		(uuid "bf3ebd31-0ee1-4acd-a6f3-c9c7723ec404")
+	)
+	(wire
+		(pts
+			(xy 50.8 35.56) (xy 88.9 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4d22883-4291-4c32-9cf5-7a26aa688bae")
+	)
+	(wire
+		(pts
+			(xy 50.8 69.85) (xy 88.9 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eee38620-b5ec-45b1-8804-801e3c971deb")
 	)
 	(sheet
 		(at 88.9 25.4)
@@ -102,6 +142,26 @@
 		(pin "USB_D1 -" bidirectional
 			(at 88.9 30.48 180)
 			(uuid "df50e8d5-d8cd-4a05-9321-223298e7adbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 88.9 67.31 180)
+			(uuid "2b58fcab-009e-4b99-8ed3-51a1b57ca36e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" input
+			(at 88.9 69.85 180)
+			(uuid "3d9896e0-00a3-4580-9c69-d3157cf475c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -199,6 +259,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" input
+			(at 50.8 67.31 0)
+			(uuid "20dbfa59-8560-49c7-bdf1-e95bd906e53f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA" input
+			(at 50.8 69.85 0)
+			(uuid "6b586a43-7a39-495a-aafd-9f274b0f4eb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -306,6 +386,26 @@
 		(pin "USB_D1 -" bidirectional
 			(at 50.8 30.48 0)
 			(uuid "36775574-d151-4795-972d-b73dfeb07795")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" bidirectional
+			(at 50.8 35.56 0)
+			(uuid "72ee093d-66e2-4405-a25b-79d511cfca83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" bidirectional
+			(at 50.8 38.1 0)
+			(uuid "8d990db0-de56-405e-8ef0-6f677a2d5210")
 			(effects
 				(font
 					(size 1.27 1.27)
