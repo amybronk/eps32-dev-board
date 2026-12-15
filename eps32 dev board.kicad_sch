@@ -59,7 +59,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 66.04) (xy 165.1 66.04)
+			(xy 127 60.96) (xy 165.1 60.96)
 		)
 		(stroke
 			(width 0)
@@ -79,7 +79,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 63.5) (xy 165.1 63.5)
+			(xy 127 58.42) (xy 165.1 58.42)
 		)
 		(stroke
 			(width 0)
@@ -129,7 +129,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 60.96) (xy 165.1 60.96)
+			(xy 127 55.88) (xy 165.1 55.88)
 		)
 		(stroke
 			(width 0)
@@ -179,7 +179,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 78.74) (xy 165.1 78.74)
+			(xy 127 73.66) (xy 165.1 73.66)
 		)
 		(stroke
 			(width 0)
@@ -209,7 +209,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 71.12) (xy 165.1 71.12)
+			(xy 127 66.04) (xy 165.1 66.04)
 		)
 		(stroke
 			(width 0)
@@ -249,7 +249,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 68.58) (xy 165.1 68.58)
+			(xy 127 63.5) (xy 165.1 63.5)
 		)
 		(stroke
 			(width 0)
@@ -259,7 +259,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 76.2) (xy 165.1 76.2)
+			(xy 127 71.12) (xy 165.1 71.12)
 		)
 		(stroke
 			(width 0)
@@ -296,16 +296,6 @@
 			(type default)
 		)
 		(uuid "a2407b84-606d-4d14-81d3-93c96be7d2db")
-	)
-	(wire
-		(pts
-			(xy 127 55.88) (xy 165.1 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5d22f04-3b39-4edf-b1c4-91b159e822aa")
 	)
 	(wire
 		(pts
@@ -359,16 +349,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 58.42) (xy 165.1 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1b0ede3-2f9f-47b9-8cbe-531600193399")
-	)
-	(wire
-		(pts
 			(xy 50.8 35.56) (xy 58.42 35.56)
 		)
 		(stroke
@@ -389,7 +369,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 73.66) (xy 165.1 73.66)
+			(xy 127 68.58) (xy 165.1 68.58)
 		)
 		(stroke
 			(width 0)
@@ -829,28 +809,8 @@
 				(justify right)
 			)
 		)
-		(pin "IO_15" bidirectional
-			(at 127 55.88 0)
-			(uuid "9412a42e-7edb-4b2b-a81f-73c5d0c29bdc")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IO_16" bidirectional
-			(at 127 58.42 0)
-			(uuid "905369aa-f87c-4615-8483-a52f1a816cd9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "IO_17" bidirectional
-			(at 127 60.96 0)
+			(at 127 55.88 0)
 			(uuid "754bd7df-fd5a-4dfa-9668-63dcc97daad4")
 			(effects
 				(font
@@ -860,7 +820,7 @@
 			)
 		)
 		(pin "IO_18" bidirectional
-			(at 127 63.5 0)
+			(at 127 58.42 0)
 			(uuid "00fda072-7c03-4f84-bda4-b5cb4f2f215e")
 			(effects
 				(font
@@ -870,7 +830,7 @@
 			)
 		)
 		(pin "IO_21" bidirectional
-			(at 127 66.04 0)
+			(at 127 60.96 0)
 			(uuid "bdd6868b-cc59-40fa-8da0-6a627ed321fc")
 			(effects
 				(font
@@ -880,7 +840,7 @@
 			)
 		)
 		(pin "IO_38" bidirectional
-			(at 127 68.58 0)
+			(at 127 63.5 0)
 			(uuid "b7ea1c96-7689-453a-aa5b-e42b5d5f80eb")
 			(effects
 				(font
@@ -890,7 +850,7 @@
 			)
 		)
 		(pin "IO_39" bidirectional
-			(at 127 71.12 0)
+			(at 127 66.04 0)
 			(uuid "477bbcde-60d0-4757-a85a-23e403b3f67e")
 			(effects
 				(font
@@ -900,7 +860,7 @@
 			)
 		)
 		(pin "IO_40" bidirectional
-			(at 127 73.66 0)
+			(at 127 68.58 0)
 			(uuid "5eb7c32f-6696-410e-8bd8-6f3d57dcfa05")
 			(effects
 				(font
@@ -910,7 +870,7 @@
 			)
 		)
 		(pin "IO_41" bidirectional
-			(at 127 76.2 0)
+			(at 127 71.12 0)
 			(uuid "efeec3d2-f7cc-40f5-8cad-34e3f6c64795")
 			(effects
 				(font
@@ -920,7 +880,7 @@
 			)
 		)
 		(pin "IO_42" bidirectional
-			(at 127 78.74 0)
+			(at 127 73.66 0)
 			(uuid "65ddc14a-e7f8-4085-8255-3af9b514e174")
 			(effects
 				(font
@@ -1217,28 +1177,8 @@
 				(justify left)
 			)
 		)
-		(pin "IO_15" bidirectional
-			(at 165.1 55.88 180)
-			(uuid "5a73ed21-a237-478e-ab98-a9ca16103fa4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "IO_16" bidirectional
-			(at 165.1 58.42 180)
-			(uuid "c6936573-5880-48d1-992f-197bde64210f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "IO_17" bidirectional
-			(at 165.1 60.96 180)
+			(at 165.1 55.88 180)
 			(uuid "c9f4e030-d3fd-4890-9ab3-b30a30d65b68")
 			(effects
 				(font
@@ -1248,7 +1188,7 @@
 			)
 		)
 		(pin "IO_18" bidirectional
-			(at 165.1 63.5 180)
+			(at 165.1 58.42 180)
 			(uuid "f0f10893-5986-48c8-90d1-40da6b72aec7")
 			(effects
 				(font
@@ -1258,7 +1198,7 @@
 			)
 		)
 		(pin "IO_21" bidirectional
-			(at 165.1 66.04 180)
+			(at 165.1 60.96 180)
 			(uuid "3c1a7218-e991-46fa-8fd7-787438781e15")
 			(effects
 				(font
@@ -1268,7 +1208,7 @@
 			)
 		)
 		(pin "IO_38" bidirectional
-			(at 165.1 68.58 180)
+			(at 165.1 63.5 180)
 			(uuid "43d9cf9a-0f6d-4fba-8f63-c256fe996ec7")
 			(effects
 				(font
@@ -1278,7 +1218,7 @@
 			)
 		)
 		(pin "IO_39" bidirectional
-			(at 165.1 71.12 180)
+			(at 165.1 66.04 180)
 			(uuid "04ac1878-5245-4860-98ed-b5ee111227e8")
 			(effects
 				(font
@@ -1288,7 +1228,7 @@
 			)
 		)
 		(pin "IO_40" bidirectional
-			(at 165.1 73.66 180)
+			(at 165.1 68.58 180)
 			(uuid "050dc67c-0c74-44de-ae7a-f5ddc16b1806")
 			(effects
 				(font
@@ -1298,7 +1238,7 @@
 			)
 		)
 		(pin "IO_41" bidirectional
-			(at 165.1 76.2 180)
+			(at 165.1 71.12 180)
 			(uuid "f215ae4a-ca0d-473e-b998-39f33ee7e42b")
 			(effects
 				(font
@@ -1308,7 +1248,7 @@
 			)
 		)
 		(pin "IO_42" bidirectional
-			(at 165.1 78.74 180)
+			(at 165.1 73.66 180)
 			(uuid "784262a8-adb7-4285-af33-28adecb4989f")
 			(effects
 				(font

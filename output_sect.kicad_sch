@@ -1471,6 +1471,12 @@
 		(uuid "2da03143-4798-4df2-97b4-32c2f8ae3d96")
 	)
 	(junction
+		(at 29.21 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fcad4d2-2c3e-49c7-922e-c38b507ab3e8")
+	)
+	(junction
 		(at 73.66 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1484,7 +1490,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 54.61) (xy 38.1 54.61)
+			(xy 26.67 54.61) (xy 38.1 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1534,7 +1540,27 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 52.07) (xy 38.1 52.07)
+			(xy 38.1 49.53) (xy 29.21 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e3c6866-1719-4b43-bbf3-a7d99c57dd16")
+	)
+	(wire
+		(pts
+			(xy 29.21 29.21) (xy 29.21 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23dd62b3-c6ad-4c59-a82e-febd28caccae")
+	)
+	(wire
+		(pts
+			(xy 26.67 52.07) (xy 38.1 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1564,7 +1590,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 36.83) (xy 38.1 36.83)
+			(xy 26.67 36.83) (xy 38.1 36.83)
 		)
 		(stroke
 			(width 0)
@@ -1584,7 +1610,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 44.45) (xy 38.1 44.45)
+			(xy 26.67 44.45) (xy 38.1 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1614,7 +1640,17 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 39.37) (xy 38.1 39.37)
+			(xy 29.21 46.99) (xy 38.1 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e23acc2-599e-4d41-a8ca-2e0534500bdf")
+	)
+	(wire
+		(pts
+			(xy 26.67 39.37) (xy 38.1 39.37)
 		)
 		(stroke
 			(width 0)
@@ -1631,6 +1667,16 @@
 			(type default)
 		)
 		(uuid "6414e7bf-3e5b-4657-ae15-2ff7fb4d3694")
+	)
+	(wire
+		(pts
+			(xy 29.21 49.53) (xy 29.21 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c3bf96-08a0-45fe-9cc1-da47e12b9a64")
 	)
 	(wire
 		(pts
@@ -1654,7 +1700,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 62.23) (xy 38.1 62.23)
+			(xy 26.67 62.23) (xy 38.1 62.23)
 		)
 		(stroke
 			(width 0)
@@ -1714,23 +1760,13 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 57.15) (xy 38.1 57.15)
+			(xy 26.67 57.15) (xy 38.1 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8ef525ed-5183-441d-80ee-b4301c5a4f40")
-	)
-	(wire
-		(pts
-			(xy 29.21 46.99) (xy 38.1 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91d78683-c1d2-4e57-945c-124c2e1fcf5b")
 	)
 	(wire
 		(pts
@@ -1764,7 +1800,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 59.69) (xy 38.1 59.69)
+			(xy 26.67 59.69) (xy 38.1 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1834,23 +1870,13 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 41.91) (xy 38.1 41.91)
+			(xy 26.67 41.91) (xy 38.1 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c24fb892-c884-4b21-bcaa-366c22a7f449")
-	)
-	(wire
-		(pts
-			(xy 29.21 49.53) (xy 38.1 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8363d72-5e9b-41fc-8e68-e951bb711d24")
 	)
 	(wire
 		(pts
@@ -1914,7 +1940,7 @@
 	)
 	(hierarchical_label "IO_10"
 		(shape bidirectional)
-		(at 29.21 57.15 180)
+		(at 26.67 57.15 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1925,7 +1951,7 @@
 	)
 	(hierarchical_label "IO_12"
 		(shape bidirectional)
-		(at 29.21 62.23 180)
+		(at 26.67 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1958,7 +1984,7 @@
 	)
 	(hierarchical_label "IO_5"
 		(shape bidirectional)
-		(at 29.21 39.37 180)
+		(at 26.67 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1991,7 +2017,7 @@
 	)
 	(hierarchical_label "IO_18"
 		(shape bidirectional)
-		(at 29.21 54.61 180)
+		(at 26.67 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2000,20 +2026,9 @@
 		)
 		(uuid "7f4cc81c-492f-4613-b66a-947d214a4d60")
 	)
-	(hierarchical_label "IO_15"
-		(shape bidirectional)
-		(at 29.21 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "836b066a-2820-448d-b51a-f13cb8f19d05")
-	)
 	(hierarchical_label "IO_17"
 		(shape bidirectional)
-		(at 29.21 52.07 180)
+		(at 26.67 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2046,7 +2061,7 @@
 	)
 	(hierarchical_label "IO_4"
 		(shape bidirectional)
-		(at 29.21 36.83 180)
+		(at 26.67 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2057,7 +2072,7 @@
 	)
 	(hierarchical_label "IO_11"
 		(shape bidirectional)
-		(at 29.21 59.69 180)
+		(at 26.67 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2101,7 +2116,7 @@
 	)
 	(hierarchical_label "IO_6"
 		(shape bidirectional)
-		(at 29.21 41.91 180)
+		(at 26.67 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2109,17 +2124,6 @@
 			(justify right)
 		)
 		(uuid "ddff24a1-69d5-4110-8862-76d65873912d")
-	)
-	(hierarchical_label "IO_16"
-		(shape bidirectional)
-		(at 29.21 49.53 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e062cf24-c20f-4e86-ae3b-bd9e04ff79d9")
 	)
 	(hierarchical_label "IO_14"
 		(shape bidirectional)
@@ -2134,7 +2138,7 @@
 	)
 	(hierarchical_label "IO_7"
 		(shape bidirectional)
-		(at 29.21 44.45 180)
+		(at 26.67 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2154,7 +2158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e31f090-a3b2-46fe-b120-d5f79fe78315")
-		(property "Reference" "#PWR0603"
+		(property "Reference" "#PWR0604"
 			(at 33.02 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -2214,7 +2218,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0603")
+					(reference "#PWR0604")
 					(unit 1)
 				)
 			)
@@ -2466,6 +2470,83 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:VUSB")
+		(at 29.21 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c62cebc-e967-4f25-88c2-6acbc7600fc8")
+		(property "Reference" "#PWR0603"
+			(at 29.21 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VUSB"
+			(at 27.432 27.686 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VUSB\""
+			(at 29.21 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eabc9f60-027a-4ff9-b78f-0129877e1063")
+		)
+		(instances
+			(project "eps32 dev board"
+				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
+					(reference "#PWR0603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x15_Pin")
 		(at 43.18 49.53 0)
 		(mirror y)
@@ -2595,7 +2676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "525bbe66-cc59-4102-928f-388ec4b2c309")
-		(property "Reference" "#PWR0605"
+		(property "Reference" "#PWR0608"
 			(at 78.74 127 0)
 			(hide yes)
 			(show_name no)
@@ -2655,7 +2736,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0605")
+					(reference "#PWR0608")
 					(unit 1)
 				)
 			)
@@ -2672,7 +2753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7076792f-8d42-460b-b292-a61d205e0041")
-		(property "Reference" "#PWR0606"
+		(property "Reference" "#PWR0609"
 			(at 82.55 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2732,7 +2813,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0606")
+					(reference "#PWR0609")
 					(unit 1)
 				)
 			)
@@ -2826,7 +2907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a45df2ba-9263-4c49-a9a6-d7a61ff20c4c")
-		(property "Reference" "#PWR0608"
+		(property "Reference" "#PWR0606"
 			(at 71.12 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2886,7 +2967,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0608")
+					(reference "#PWR0606")
 					(unit 1)
 				)
 			)
@@ -2903,7 +2984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b10c2d66-70ac-4e7f-b054-d1e66f4d6516")
-		(property "Reference" "#PWR0607"
+		(property "Reference" "#PWR0605"
 			(at 35.56 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2963,7 +3044,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0607")
+					(reference "#PWR0605")
 					(unit 1)
 				)
 			)
@@ -3252,7 +3333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1ecf625-aa7a-493c-8d51-47ecc45a8698")
-		(property "Reference" "#PWR0604"
+		(property "Reference" "#PWR0607"
 			(at 74.93 127 0)
 			(hide yes)
 			(show_name no)
@@ -3312,7 +3393,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/947c3e5c-7484-4cf3-bf8d-9cc8a3916be4"
-					(reference "#PWR0604")
+					(reference "#PWR0607")
 					(unit 1)
 				)
 			)

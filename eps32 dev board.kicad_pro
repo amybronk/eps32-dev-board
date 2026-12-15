@@ -60,16 +60,22 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -140,22 +146,22 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.3,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
-        "min_silk_clearance": 0.0,
+        "min_silk_clearance": 0.18,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.2,
+        "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -206,7 +212,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +241,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -502,7 +515,8 @@
       "my_passive",
       "my_power_IC",
       "my_sensors",
-      "my_ESD_chip"
+      "my_ESD_chip",
+      "my_CLOCK_chip"
     ]
   },
   "meta": {
@@ -774,7 +788,7 @@
         "uuid": "4d990ac7-9d6b-4af0-95cd-ad874c8af078"
       }
     ],
-    "used_designators": "#FLG1-3,#FLG201-202,#FLG301-302,#PWR1-46,#PWR201-216,#PWR301-303,#PWR401-408,#PWR501-512,#PWR601-608,3V601,C1-20,C201-204,C301-305,C401-404,C501-507,D1-4,D201-202,D601,GND1,IC1-10,IC201-202,IC301,IC401,IC501-506,J1-5,J201-202,J501,J601-602,JP1-4,JP401-404,L1-2,L301,LED1-5,LED201-204,R1-21,R201-211,R301-304,R401-402,R501-504,RX401,S1-2,S401-402,SCL401,SDA401,TX401,U1-2,U201,VUSB601,tp1-7,tp401-404,tp601-603",
+    "used_designators": "#FLG1-3,#FLG201-202,#FLG301-302,#PWR1-46,#PWR201-216,#PWR301-303,#PWR401-410,#PWR501-512,#PWR601-609,3V601,C1-20,C201-204,C301-305,C401-406,C501-507,D1-4,D201-202,D601,GND1,IC1-10,IC201-202,IC301,IC401,IC501-506,J1-5,J201-202,J501,J601-602,JP1-4,JP401-404,L1-2,L301,LED1-5,LED201-204,R1-21,R201-211,R301-304,R401-403,R501-504,RX401,S1-2,S401-402,SCL401,SDA401,TX401,U1-2,U201,VUSB601,XTAL401,tp1-7,tp401-404,tp601-603",
     "variants": []
   },
   "sheets": [
