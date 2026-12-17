@@ -3137,7 +3137,7 @@
 		(dnp no)
 		(uuid "743df2dd-3a06-4eb2-a627-194a3c5aaae4")
 		(property "Reference" "R301"
-			(at 64.516 54.864 0)
+			(at 63.754 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4284,7 +4284,7 @@
 		(dnp no)
 		(uuid "d8c72095-2791-48e4-ab27-1dca1fcc3488")
 		(property "Reference" "R303"
-			(at 57.15 60.96 90)
+			(at 53.848 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4295,7 +4295,7 @@
 			)
 		)
 		(property "Value" "1R"
-			(at 57.15 63.5 90)
+			(at 55.88 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
