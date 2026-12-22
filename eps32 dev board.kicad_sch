@@ -12,7 +12,7 @@
 	)
 	(lib_symbols)
 	(junction
-		(at 54.61 105.41)
+		(at 54.61 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6fa7288a-ca12-4a69-b36e-ed78d5f00118")
@@ -66,13 +66,13 @@
 		(uuid "e1da3969-596f-4a04-9f15-33da8f459d1e")
 	)
 	(junction
-		(at 62.23 113.03)
+		(at 62.23 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e33795ca-9be4-4f5b-b423-4a831f8c7433")
 	)
 	(junction
-		(at 64.77 115.57)
+		(at 64.77 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e7a8c93e-f1a2-4b6c-a1f7-68efec31d08d")
@@ -177,7 +177,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 123.19) (xy 88.9 123.19)
+			(xy 50.8 107.95) (xy 88.9 107.95)
 		)
 		(stroke
 			(width 0)
@@ -197,7 +197,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 115.57) (xy 64.77 115.57)
+			(xy 50.8 100.33) (xy 64.77 100.33)
 		)
 		(stroke
 			(width 0)
@@ -207,7 +207,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 110.49) (xy 88.9 110.49)
+			(xy 50.8 95.25) (xy 88.9 95.25)
 		)
 		(stroke
 			(width 0)
@@ -247,7 +247,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 105.41) (xy 54.61 105.41)
+			(xy 50.8 90.17) (xy 54.61 90.17)
 		)
 		(stroke
 			(width 0)
@@ -267,7 +267,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 55.88) (xy 165.1 55.88)
+			(xy 127 53.34) (xy 165.1 53.34)
 		)
 		(stroke
 			(width 0)
@@ -277,7 +277,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 50.8) (xy 165.1 50.8)
+			(xy 127 48.26) (xy 165.1 48.26)
 		)
 		(stroke
 			(width 0)
@@ -297,7 +297,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 102.87) (xy 62.23 113.03)
+			(xy 62.23 87.63) (xy 62.23 97.79)
 		)
 		(stroke
 			(width 0)
@@ -327,7 +327,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 102.87) (xy 64.77 115.57)
+			(xy 64.77 87.63) (xy 64.77 100.33)
 		)
 		(stroke
 			(width 0)
@@ -397,7 +397,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 107.95) (xy 88.9 107.95)
+			(xy 50.8 92.71) (xy 88.9 92.71)
 		)
 		(stroke
 			(width 0)
@@ -407,7 +407,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 113.03) (xy 88.9 113.03)
+			(xy 62.23 97.79) (xy 88.9 97.79)
 		)
 		(stroke
 			(width 0)
@@ -457,7 +457,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 113.03) (xy 62.23 113.03)
+			(xy 50.8 97.79) (xy 62.23 97.79)
 		)
 		(stroke
 			(width 0)
@@ -467,7 +467,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 105.41) (xy 88.9 105.41)
+			(xy 54.61 90.17) (xy 88.9 90.17)
 		)
 		(stroke
 			(width 0)
@@ -497,7 +497,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 102.87) (xy 54.61 105.41)
+			(xy 54.61 87.63) (xy 54.61 90.17)
 		)
 		(stroke
 			(width 0)
@@ -507,7 +507,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 118.11) (xy 88.9 118.11)
+			(xy 50.8 102.87) (xy 88.9 102.87)
 		)
 		(stroke
 			(width 0)
@@ -517,7 +517,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 115.57) (xy 88.9 115.57)
+			(xy 64.77 100.33) (xy 88.9 100.33)
 		)
 		(stroke
 			(width 0)
@@ -534,6 +534,16 @@
 			(type default)
 		)
 		(uuid "b313e59a-7a4b-472f-a4bf-717ef8071bd7")
+	)
+	(wire
+		(pts
+			(xy 50.8 110.49) (xy 88.9 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4760d64-0e23-48ef-8042-756b608a5a07")
 	)
 	(wire
 		(pts
@@ -577,7 +587,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 120.65) (xy 88.9 120.65)
+			(xy 50.8 105.41) (xy 88.9 105.41)
 		)
 		(stroke
 			(width 0)
@@ -604,16 +614,6 @@
 			(type default)
 		)
 		(uuid "de7d567b-ce17-47d3-ae81-851e8e864a75")
-	)
-	(wire
-		(pts
-			(xy 127 48.26) (xy 165.1 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee106083-1266-48bd-afd7-2d225472820f")
 	)
 	(wire
 		(pts
@@ -647,7 +647,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 53.34) (xy 165.1 53.34)
+			(xy 127 50.8) (xy 165.1 50.8)
 		)
 		(stroke
 			(width 0)
@@ -736,7 +736,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 64.77 102.87 0)
+		(at 64.77 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -745,7 +745,7 @@
 		)
 		(uuid "1d4802a3-b087-4608-ac4c-d4dcc73be6cb")
 		(property "Netclass" "DATA"
-			(at 64.77 99.568 90)
+			(at 64.77 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -756,7 +756,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -69.85 72.39 0)
+			(at -69.85 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -906,7 +906,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 62.23 102.87 0)
+		(at 62.23 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -915,7 +915,7 @@
 		)
 		(uuid "680f3b6c-0a06-4da6-8afd-975787be6dce")
 		(property "Netclass" "DATA"
-			(at 62.23 99.568 90)
+			(at 62.23 84.328 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -926,7 +926,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -72.39 72.39 0)
+			(at -72.39 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1076,7 +1076,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 54.61 102.87 0)
+		(at 54.61 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1085,7 +1085,7 @@
 		)
 		(uuid "eab1c763-1fcf-4ff1-a046-3b2e99f8ad05")
 		(property "Netclass" "CLOCK"
-			(at 51.562 99.06 0)
+			(at 51.562 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1096,7 +1096,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -185.42 80.01 0)
+			(at -185.42 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1143,7 +1143,7 @@
 	)
 	(sheet
 		(at 88.9 25.4)
-		(size 38.1 101.6)
+		(size 38.1 139.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1169,7 +1169,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU_sect.kicad_sch"
-			(at 88.9 127.5846 0)
+			(at 88.9 165.6846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1320,7 +1320,7 @@
 			)
 		)
 		(pin "IO_45" bidirectional
-			(at 127 50.8 0)
+			(at 127 48.26 0)
 			(uuid "237bbf61-d87d-4ee7-bada-cfa1c218d45b")
 			(effects
 				(font
@@ -1330,7 +1330,7 @@
 			)
 		)
 		(pin "IO_46" bidirectional
-			(at 127 53.34 0)
+			(at 127 50.8 0)
 			(uuid "65659113-f3a5-4686-b1af-b2a71a20f013")
 			(effects
 				(font
@@ -1340,7 +1340,7 @@
 			)
 		)
 		(pin "IO_48" bidirectional
-			(at 127 55.88 0)
+			(at 127 53.34 0)
 			(uuid "73aac3dd-f5ff-4c6d-abfb-52e645b78345")
 			(effects
 				(font
@@ -1350,7 +1350,7 @@
 			)
 		)
 		(pin "LoRa_CLK" bidirectional
-			(at 88.9 105.41 180)
+			(at 88.9 90.17 180)
 			(uuid "cadc4d2d-2d97-481c-8224-9786835b4732")
 			(effects
 				(font
@@ -1360,7 +1360,7 @@
 			)
 		)
 		(pin "LoRa_CS" bidirectional
-			(at 88.9 107.95 180)
+			(at 88.9 92.71 180)
 			(uuid "b7a59e9c-165b-400d-a418-792b5287a127")
 			(effects
 				(font
@@ -1370,7 +1370,7 @@
 			)
 		)
 		(pin "LoRa_DIO1" bidirectional
-			(at 88.9 110.49 180)
+			(at 88.9 95.25 180)
 			(uuid "bfca4f2f-e07e-421b-8ed1-f2822098aa7b")
 			(effects
 				(font
@@ -1380,7 +1380,7 @@
 			)
 		)
 		(pin "LoRa_MISO" bidirectional
-			(at 88.9 113.03 180)
+			(at 88.9 97.79 180)
 			(uuid "5944710e-deee-49a3-b11f-1fa2b6fb1ad5")
 			(effects
 				(font
@@ -1390,7 +1390,7 @@
 			)
 		)
 		(pin "LoRa_MOSI" bidirectional
-			(at 88.9 115.57 180)
+			(at 88.9 100.33 180)
 			(uuid "5234454d-6bb2-49cc-bce2-0033762b272c")
 			(effects
 				(font
@@ -1400,7 +1400,7 @@
 			)
 		)
 		(pin "LoRa_RS" bidirectional
-			(at 88.9 118.11 180)
+			(at 88.9 102.87 180)
 			(uuid "10954233-21db-4ccf-bda5-42b5c1b70baa")
 			(effects
 				(font
@@ -1410,7 +1410,7 @@
 			)
 		)
 		(pin "LoRa_RXEN" bidirectional
-			(at 88.9 120.65 180)
+			(at 88.9 105.41 180)
 			(uuid "738a69ea-6cfe-41e9-aef6-095f4e21dfde")
 			(effects
 				(font
@@ -1420,7 +1420,7 @@
 			)
 		)
 		(pin "LoRa_TXEN" bidirectional
-			(at 88.9 123.19 180)
+			(at 88.9 107.95 180)
 			(uuid "c50839da-055f-4b69-9776-cf7411b5ee86")
 			(effects
 				(font
@@ -1499,14 +1499,14 @@
 				(justify right)
 			)
 		)
-		(pin "IO_40" bidirectional
-			(at 127 48.26 0)
-			(uuid "bab1c4be-3899-4a36-8ff0-1006fdee92e2")
+		(pin "LoRa_BUSY" bidirectional
+			(at 88.9 110.49 180)
+			(uuid "ada267c9-d05e-4db0-b425-b862b730b512")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(instances
@@ -1565,7 +1565,7 @@
 	)
 	(sheet
 		(at 25.4 63.5)
-		(size 25.4 25.4)
+		(size 25.4 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1591,7 +1591,7 @@
 			)
 		)
 		(property "Sheetfile" "sensor_sect.kicad_sch"
-			(at 25.4 89.4846 0)
+			(at 25.4 74.2446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1630,8 +1630,8 @@
 		)
 	)
 	(sheet
-		(at 25.4 101.6)
-		(size 25.4 25.4)
+		(at 25.4 86.36)
+		(size 25.4 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1646,7 +1646,7 @@
 		)
 		(uuid "7b2630e1-df9a-4649-8bf0-b863c66c258d")
 		(property "Sheetname" "wireless module"
-			(at 25.4 100.8884 0)
+			(at 25.4 85.6484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1657,7 +1657,7 @@
 			)
 		)
 		(property "Sheetfile" "wireless_module.kicad_sch"
-			(at 25.4 127.5846 0)
+			(at 25.4 114.8846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1668,7 +1668,7 @@
 			)
 		)
 		(pin "LoRa_CLK" bidirectional
-			(at 50.8 105.41 0)
+			(at 50.8 90.17 0)
 			(uuid "6fb28b26-d93b-4814-beb1-e2d8fd36ba39")
 			(effects
 				(font
@@ -1678,7 +1678,7 @@
 			)
 		)
 		(pin "LoRa_CS" bidirectional
-			(at 50.8 107.95 0)
+			(at 50.8 92.71 0)
 			(uuid "97831048-2475-4f2d-84ac-ff30a61754ca")
 			(effects
 				(font
@@ -1688,7 +1688,7 @@
 			)
 		)
 		(pin "LoRa_DIO1" bidirectional
-			(at 50.8 110.49 0)
+			(at 50.8 95.25 0)
 			(uuid "f91da0d1-c38e-412d-b1d0-68320a82bd10")
 			(effects
 				(font
@@ -1698,7 +1698,7 @@
 			)
 		)
 		(pin "LoRa_MISO" bidirectional
-			(at 50.8 113.03 0)
+			(at 50.8 97.79 0)
 			(uuid "8ac67f9f-d5c1-415a-8ff2-0bce65256595")
 			(effects
 				(font
@@ -1708,7 +1708,7 @@
 			)
 		)
 		(pin "LoRa_MOSI" bidirectional
-			(at 50.8 115.57 0)
+			(at 50.8 100.33 0)
 			(uuid "479e301b-7cdc-4f13-a936-e3747442dd88")
 			(effects
 				(font
@@ -1718,7 +1718,7 @@
 			)
 		)
 		(pin "LoRa_RS" bidirectional
-			(at 50.8 118.11 0)
+			(at 50.8 102.87 0)
 			(uuid "ddc53867-dbb4-42f9-b6f5-2d4d764fd44a")
 			(effects
 				(font
@@ -1728,7 +1728,7 @@
 			)
 		)
 		(pin "LoRa_RXEN" bidirectional
-			(at 50.8 120.65 0)
+			(at 50.8 105.41 0)
 			(uuid "42f7e830-59fb-448d-bf70-0c63066a07b7")
 			(effects
 				(font
@@ -1738,8 +1738,18 @@
 			)
 		)
 		(pin "LoRa_TXEN" bidirectional
-			(at 50.8 123.19 0)
+			(at 50.8 107.95 0)
 			(uuid "628061d3-cfa1-4fc3-94fb-5ff8e6d191a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LoRa_BUSY" bidirectional
+			(at 50.8 110.49 0)
+			(uuid "dafbdad4-1503-4518-a8c9-6a7218e0bee0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1757,7 +1767,7 @@
 	)
 	(sheet
 		(at 165.1 25.4)
-		(size 38.1 101.6)
+		(size 38.1 80.01)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1783,7 +1793,7 @@
 			)
 		)
 		(property "Sheetfile" "output_sect.kicad_sch"
-			(at 165.1 127.5846 0)
+			(at 165.1 105.9946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1856,6 +1866,116 @@
 		(pin "SD_cd" bidirectional
 			(at 165.1 101.6 180)
 			(uuid "8f89d114-336c-41ca-b54d-ad081a332547")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_1" bidirectional
+			(at 165.1 27.94 180)
+			(uuid "b110ee28-37ed-4cec-b691-c8399085d9b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_2" bidirectional
+			(at 165.1 30.48 180)
+			(uuid "08bca52e-7bc4-4e0a-97c0-0ea460d1f28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_3" bidirectional
+			(at 165.1 33.02 180)
+			(uuid "d99c4b76-44df-4422-8089-353b336ea1df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_4" bidirectional
+			(at 165.1 35.56 180)
+			(uuid "a93e4dd7-38c4-4279-8dc2-50f07ed7dd35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_5" bidirectional
+			(at 165.1 38.1 180)
+			(uuid "2087530f-f154-4eb0-bbe2-b03c82c004cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_6" bidirectional
+			(at 165.1 40.64 180)
+			(uuid "319083f6-f957-4b10-85c1-c855fec4a6df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_17" bidirectional
+			(at 165.1 43.18 180)
+			(uuid "72560efd-31d0-44f1-a9ab-36ab06f81179")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_18" bidirectional
+			(at 165.1 45.72 180)
+			(uuid "c11149ca-ccbb-4a61-90a9-c87b6ecc4add")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_45" bidirectional
+			(at 165.1 48.26 180)
+			(uuid "fbc4a21d-893b-4b68-88b6-30856c19be52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_46" bidirectional
+			(at 165.1 50.8 180)
+			(uuid "2a5f7baa-ab1d-4fd7-af2b-83181b1998b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO_48" bidirectional
+			(at 165.1 53.34 180)
+			(uuid "c75bea2a-987b-474c-9292-649128966ce9")
 			(effects
 				(font
 					(size 1.27 1.27)

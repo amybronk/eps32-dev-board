@@ -1414,10 +1414,6 @@
 		(uuid "66ec2daf-0d50-45cb-b393-4219ac2c93a6")
 	)
 	(no_connect
-		(at 109.22 60.96)
-		(uuid "c2788e84-8ebc-4284-8eca-e8908e01e762")
-	)
-	(no_connect
 		(at 144.78 58.42)
 		(uuid "e19cb13f-e71a-41c1-8b1f-c9cd21f6aed7")
 	)
@@ -1580,6 +1576,16 @@
 			(type default)
 		)
 		(uuid "5a935903-4655-46ff-abeb-8d82f979a0e4")
+	)
+	(wire
+		(pts
+			(xy 106.68 60.96) (xy 109.22 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cf95531-4b6a-4e5c-8ba8-19ff8b22c2df")
 	)
 	(wire
 		(pts
@@ -1774,6 +1780,17 @@
 			(justify right)
 		)
 		(uuid "a2c58ae5-1f27-4d6b-886c-c800924aea25")
+	)
+	(hierarchical_label "LoRa_BUSY"
+		(shape bidirectional)
+		(at 106.68 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b66c260c-7b4c-4559-b555-75404610ace0")
 	)
 	(hierarchical_label "LoRa_CS"
 		(shape bidirectional)
@@ -2371,7 +2388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af7b5b1f-e89b-46e2-b41b-941324318bd2")
-		(property "Reference" "R703"
+		(property "Reference" "R701"
 			(at 87.884 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2609,7 +2626,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "R703")
+					(reference "R701")
 					(unit 1)
 				)
 			)
@@ -2627,7 +2644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afc2d5d0-29ee-4462-a159-c617b15e2588")
-		(property "Reference" "#PWR0704"
+		(property "Reference" "#PWR0701"
 			(at 147.32 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2687,7 +2704,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "#PWR0704")
+					(reference "#PWR0701")
 					(unit 1)
 				)
 			)
@@ -2704,7 +2721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b71f057a-0fbd-409c-bf98-459c25baae58")
-		(property "Reference" "#PWR0705"
+		(property "Reference" "#PWR0704"
 			(at 71.12 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2764,7 +2781,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "#PWR0705")
+					(reference "#PWR0704")
 					(unit 1)
 				)
 			)
@@ -2782,7 +2799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfdf6d77-ca89-452e-a75f-f39044079fe6")
-		(property "Reference" "#PWR0706"
+		(property "Reference" "#PWR0702"
 			(at 90.17 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2842,7 +2859,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "#PWR0706")
+					(reference "#PWR0702")
 					(unit 1)
 				)
 			)
@@ -2859,7 +2876,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c03893a5-513e-4394-8e48-40808f9a478c")
-		(property "Reference" "R701"
+		(property "Reference" "R702"
 			(at 61.214 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3097,7 +3114,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "R701")
+					(reference "R702")
 					(unit 1)
 				)
 			)
@@ -3369,7 +3386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de8b074c-cba1-41ab-907c-a431f97aa008")
-		(property "Reference" "#PWR0701"
+		(property "Reference" "#PWR0705"
 			(at 147.32 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3429,7 +3446,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "#PWR0701")
+					(reference "#PWR0705")
 					(unit 1)
 				)
 			)
@@ -3446,7 +3463,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb69e4c8-c200-4a5f-a6d9-884c5a70a782")
-		(property "Reference" "R702"
+		(property "Reference" "R703"
 			(at 68.834 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +3701,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/7b2630e1-df9a-4649-8bf0-b863c66c258d"
-					(reference "R702")
+					(reference "R703")
 					(unit 1)
 				)
 			)

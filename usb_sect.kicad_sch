@@ -6628,7 +6628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17e2b808-2967-4f9a-a053-e411808d9a81")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0210"
 			(at 190.5 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6688,7 +6688,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/99420e35-1754-48fe-8b25-3bdf456eb4c2"
-					(reference "#PWR0211")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -11454,7 +11454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "943dc793-4981-4aae-9987-93af1d136085")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0211"
 			(at 95.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11514,7 +11514,7 @@
 		(instances
 			(project "eps32 dev board"
 				(path "/4d990ac7-9d6b-4af0-95cd-ad874c8af078/99420e35-1754-48fe-8b25-3bdf456eb4c2"
-					(reference "#PWR0210")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
